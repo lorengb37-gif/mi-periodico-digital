@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-02", numero: 336, archivo: "ediciones/2026-12-02.js", portada: "The Trade Desk reparte el crédito de la venta" },
   { fecha: "2026-12-01", numero: 335, archivo: "ediciones/2026-12-01.js", portada: "El CTV de calidad sube casi 20 %" },
   { fecha: "2026-11-30", numero: 334, archivo: "ediciones/2026-11-30.js", portada: "Cómo escoge ChatGPT qué anuncio enseñar" },
   { fecha: "2026-11-29", numero: 333, archivo: "ediciones/2026-11-29.js", portada: "Google Ads cierra la meta de citas a la salud" },
