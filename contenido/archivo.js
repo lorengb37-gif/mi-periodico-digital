@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-06", numero: 340, archivo: "ediciones/2026-12-06.js", portada: "La palabra exacta ya entra en las respuestas de IA de Google" },
   { fecha: "2026-12-05", numero: 339, archivo: "ediciones/2026-12-05.js", portada: "ChatGPT Ads llega a US$3,000 millones al año" },
   { fecha: "2026-12-04", numero: 338, archivo: "ediciones/2026-12-04.js", portada: "Google apaga Shopping en Italia el 16 de diciembre" },
   { fecha: "2026-12-03", numero: 337, archivo: "ediciones/2026-12-03.js", portada: "Disney vende el Super Bowl 61 como un upfront" },
