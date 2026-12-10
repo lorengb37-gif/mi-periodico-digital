@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-10", numero: 344, archivo: "ediciones/2026-12-10.js", portada: "Butler/Till: agentes compran 20 % en 2027" },
   { fecha: "2026-12-09", numero: 343, archivo: "ediciones/2026-12-09.js", portada: "Magnite compra Yospace pa’l deporte en vivo" },
   { fecha: "2026-12-08", numero: 342, archivo: "ediciones/2026-12-08.js", portada: "Amazon y Google cambian cómo cuentan las impresiones" },
   { fecha: "2026-12-07", numero: 341, archivo: "ediciones/2026-12-07.js", portada: "Microsoft usa tus titulares sobrantes como sitelinks" },
