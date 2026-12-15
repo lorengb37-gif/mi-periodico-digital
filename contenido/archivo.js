@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-15", numero: 349, archivo: "ediciones/2026-12-15.js", portada: "La mitad de los anunciantes de ChatGPT no repite" },
   { fecha: "2026-12-14", numero: 348, archivo: "ediciones/2026-12-14.js", portada: "El scatter de TV cae más de 10 % en el 4T" },
   { fecha: "2026-12-13", numero: 347, archivo: "ediciones/2026-12-13.js", portada: "Unilever pone a concursar su cuenta global de medios" },
   { fecha: "2026-12-12", numero: 346, archivo: "ediciones/2026-12-12.js", portada: "Netflix se queda con los Mundiales 2030 y 2034" },
