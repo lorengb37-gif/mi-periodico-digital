@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-17", numero: 351, archivo: "ediciones/2026-12-17.js", portada: "AppLovin ofrece US$1,500 millones por Criteo" },
   { fecha: "2026-12-16", numero: 350, archivo: "ediciones/2026-12-16.js", portada: "iProspect: los PMPs, hasta 70 % de la programática" },
   { fecha: "2026-12-15", numero: 349, archivo: "ediciones/2026-12-15.js", portada: "La mitad de los anunciantes de ChatGPT no repite" },
   { fecha: "2026-12-14", numero: 348, archivo: "ediciones/2026-12-14.js", portada: "El scatter de TV cae más de 10 % en el 4T" },
