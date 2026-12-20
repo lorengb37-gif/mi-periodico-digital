@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-20", numero: 354, archivo: "ediciones/2026-12-20.js", portada: "The Trade Desk apaga Solimar el 2 de febrero" },
   { fecha: "2026-12-19", numero: 353, archivo: "ediciones/2026-12-19.js", portada: "Omnicom Media, el más grande de 2026" },
   { fecha: "2026-12-18", numero: 352, archivo: "ediciones/2026-12-18.js", portada: "Meta: compras 13 % más baratas en el Cyber 5" },
   { fecha: "2026-12-17", numero: 351, archivo: "ediciones/2026-12-17.js", portada: "AppLovin ofrece US$1,500 millones por Criteo" },
