@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-22", numero: 356, archivo: "ediciones/2026-12-22.js", portada: "Solo 7 % pagaría Netflix por el Mundial" },
   { fecha: "2026-12-21", numero: 355, archivo: "ediciones/2026-12-21.js", portada: "Programática: el comprador retoma el control" },
   { fecha: "2026-12-20", numero: 354, archivo: "ediciones/2026-12-20.js", portada: "The Trade Desk apaga Solimar el 2 de febrero" },
   { fecha: "2026-12-19", numero: 353, archivo: "ediciones/2026-12-19.js", portada: "Omnicom Media, el más grande de 2026" },
