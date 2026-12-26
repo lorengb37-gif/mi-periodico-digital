@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-26", numero: 360, archivo: "ediciones/2026-12-26.js", portada: "Amazon negocia con los asistentes de OpenAI y Meta" },
   { fecha: "2026-12-25", numero: 359, archivo: "ediciones/2026-12-25.js", portada: "Google quiere crédito sin clic en la IA" },
   { fecha: "2026-12-24", numero: 358, archivo: "ediciones/2026-12-24.js", portada: "Google manda las Smart a Performance Max" },
   { fecha: "2026-12-23", numero: 357, archivo: "ediciones/2026-12-23.js", portada: "Google saca a los agentes de IA de DV360" },
