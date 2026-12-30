@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2026-12-30", numero: 364, archivo: "ediciones/2026-12-30.js", portada: "Visibilidad en IA: parte del dato ya es gratis" },
   { fecha: "2026-12-29", numero: 363, archivo: "ediciones/2026-12-29.js", portada: "Google Shopping: un logo por campaña" },
   { fecha: "2026-12-28", numero: 362, archivo: "ediciones/2026-12-28.js", portada: "Amazon DSP: la celda en blanco bloquea la app" },
   { fecha: "2026-12-27", numero: 361, archivo: "ediciones/2026-12-27.js", portada: "Google baja la vara pa’l titular con formulario" },
