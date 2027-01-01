@@ -16,6 +16,7 @@
     portada  el titular corto de la nota principal (se ve en el calendario)
 */
 window.ARCHIVO = [
+  { fecha: "2027-01-01", numero: 1, archivo: "ediciones/2027-01-01.js", portada: "ChatGPT Ads no acepta enlaces a Instagram" },
   { fecha: "2026-12-31", numero: 365, archivo: "ediciones/2026-12-31.js", portada: "Google Ads pausará cuentas sin certificación" },
   { fecha: "2026-12-30", numero: 364, archivo: "ediciones/2026-12-30.js", portada: "Visibilidad en IA: parte del dato ya es gratis" },
   { fecha: "2026-12-29", numero: 363, archivo: "ediciones/2026-12-29.js", portada: "Google Shopping: un logo por campaña" },
